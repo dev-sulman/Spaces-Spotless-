@@ -7,7 +7,7 @@ import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
   title: 'Spotless Spaces | Professional Cleaning Services',
-  description: 'Reliable, high-quality cleaning solutions for your home and workplace.',
+  description: 'Spotless Spaces offers professional, reliable cleaning services for your home and office. Get a free, instant quote and book your cleaning online today!',
 };
 
 export default function RootLayout({
