@@ -13,6 +13,9 @@ import {
   ChevronRight,
   Home as HomeIcon,
   Building2,
+  FileText,
+  CalendarDays,
+  Sparkles,
 } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
@@ -53,9 +56,12 @@ const residentialFeatures = {
   whyChooseUs: [
     'Trusted and background-checked staff',
     'Safe and eco-friendly products',
-    'Flexible scheduling',
-    'Attention to detail',
+    'Flexible scheduling to fit your life',
+    'Meticulous attention to detail',
     '100% satisfaction focused',
+    'Customized cleaning plans',
+    'Easy online booking and management',
+    'Transparent pricing with instant quotes'
   ],
 };
 
@@ -111,6 +117,14 @@ const faqItems = [
     {
         question: "Do I need to be home during the cleaning?",
         answer: "No, you don't need to be home. Most of our clients provide us with a key or a code to access their property. All our staff are background-checked and fully trustworthy."
+    },
+    {
+        question: "What if I'm not satisfied with the cleaning?",
+        answer: "Your satisfaction is our top priority. If you're not happy with any aspect of our service, please contact us within 24 hours, and we will send a team back to re-clean the specific areas at no additional cost."
+    },
+    {
+        question: "How is the pricing determined?",
+        answer: "Our pricing is based on the size of your property, the type of cleaning you select (standard, deep clean, etc.), and any specific add-ons you request. You can get a transparent, instant estimate using our online booking form."
     }
 ];
 
@@ -151,6 +165,47 @@ export default function Home() {
               <Button asChild size="lg" variant="outline" className="text-white border-white hover:bg-white/10">
                 <Link href="/#services">Learn More</Link>
               </Button>
+            </div>
+          </div>
+        </section>
+
+        {/* How It Works Section */}
+        <section id="how-it-works" className="py-16 md:py-24 bg-card">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-headline font-bold">How It Works</h2>
+              <p className="mt-2 text-lg text-muted-foreground max-w-2xl mx-auto">
+                Booking your perfect cleaning is as easy as 1, 2, 3.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-3 gap-8 text-center">
+              <div className="flex flex-col items-center">
+                <div className="flex items-center justify-center h-20 w-20 rounded-full bg-primary text-primary-foreground mb-4">
+                  <FileText className="h-10 w-10" />
+                </div>
+                <h3 className="text-xl font-bold mb-2">1. Get a Custom Quote</h3>
+                <p className="text-muted-foreground">
+                  Use our simple booking form to tell us about your space and needs. Our AI-powered tool generates a personalized plan and an instant price.
+                </p>
+              </div>
+              <div className="flex flex-col items-center">
+                <div className="flex items-center justify-center h-20 w-20 rounded-full bg-primary text-primary-foreground mb-4">
+                  <CalendarDays className="h-10 w-10" />
+                </div>
+                <h3 className="text-xl font-bold mb-2">2. Schedule a Date</h3>
+                <p className="text-muted-foreground">
+                  Pick a date and time that works for you. We offer flexible scheduling to fit your busy life.
+                </p>
+              </div>
+              <div className="flex flex-col items-center">
+                <div className="flex items-center justify-center h-20 w-20 rounded-full bg-primary text-primary-foreground mb-4">
+                  <Sparkles className="h-10 w-10" />
+                </div>
+                <h3 className="text-xl font-bold mb-2">3. Enjoy Your Spotless Space</h3>
+                <p className="text-muted-foreground">
+                  Our professional cleaners will arrive on time and leave your space sparkling. It's that simple!
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -211,18 +266,6 @@ export default function Home() {
                          <ul className="space-y-1 list-disc list-inside text-muted-foreground">
                             {residentialFeatures.additionalOptions.map((item, j) => <li key={j}>{item}</li>)}
                           </ul>
-                      </AccordionContent>
-                    </AccordionItem>
-                    <AccordionItem value="item-3">
-                      <AccordionTrigger>Why Choose Us</AccordionTrigger>
-                      <AccordionContent>
-                        <ul className="space-y-2">
-                          {residentialFeatures.whyChooseUs.map((item, j) => (
-                            <li key={j} className="flex items-center gap-2 text-muted-foreground">
-                              <CheckCircle2 className="h-4 w-4 text-primary" /> <span>{item}</span>
-                            </li>
-                          ))}
-                        </ul>
                       </AccordionContent>
                     </AccordionItem>
                   </Accordion>
@@ -294,8 +337,28 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Why Choose Us Section */}
+        <section id="why-us" className="py-16 md:py-24 bg-card">
+            <div className="container mx-auto px-4 max-w-5xl">
+                <div className="text-center mb-12">
+                    <h2 className="text-3xl md:text-4xl font-headline font-bold">Why Choose Spotless Spaces?</h2>
+                    <p className="mt-2 text-lg text-muted-foreground">We're more than just a cleaning service. We're your partners in maintaining a clean and healthy environment.</p>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-x-8 gap-y-6">
+                    {residentialFeatures.whyChooseUs.map((feature, index) => (
+                        <div key={index} className="flex items-start gap-4">
+                            <CheckCircle2 className="h-6 w-6 text-primary flex-shrink-0 mt-1" />
+                            <div>
+                                <p className="font-medium">{feature}</p>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            </div>
+        </section>
+
         {/* FAQ Section */}
-        <section id="faq" className="py-16 md:py-24 bg-card">
+        <section id="faq" className="py-16 md:py-24 bg-background">
             <div className="container mx-auto px-4 max-w-3xl">
                 <div className="text-center mb-12">
                     <h2 className="text-3xl md:text-4xl font-headline font-bold">Frequently Asked Questions</h2>
