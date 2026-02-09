@@ -27,7 +27,7 @@ export function Header() {
               Services
             </Link>
             <Link
-              href="/book"
+              href="/#booking"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
               Book Now
@@ -56,19 +56,19 @@ export function Header() {
               <div className="my-4 h-[calc(100vh-8rem)] pb-10 pl-6">
                 <div className="flex flex-col space-y-3">
                   <Link href="/#services" className="text-foreground" onClick={() => setIsOpen(false)}>Services</Link>
-                  <Link href="/book" className="text-foreground/60" onClick={() => setIsOpen(false)}>Book Now</Link>
+                  <Link href="/#booking" className="text-foreground/60" onClick={() => setIsOpen(false)}>Book Now</Link>
                   <Link href="/#faq" className="text-foreground/60" onClick={() => setIsOpen(false)}>FAQ</Link>
-                  <Link href="/login" className="text-foreground/60" onClick={() => setIsOpen(false)}>Login</Link>
+                  <Link href="/#login" className="text-foreground/60" onClick={() => setIsOpen(false)}>Login</Link>
                 </div>
               </div>
             </SheetContent>
           </Sheet>
           <nav className="hidden md:flex items-center gap-2">
             <Button variant="ghost" asChild>
-                <Link href="/login">Log In</Link>
+                <Link href="/#login">Log In</Link>
             </Button>
             <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
-                <Link href="/book">Get a Quote</Link>
+                <Link href="/#booking">Get a Quote</Link>
             </Button>
           </nav>
         </div>

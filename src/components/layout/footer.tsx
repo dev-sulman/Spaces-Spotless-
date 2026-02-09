@@ -14,7 +14,7 @@ export function Footer() {
             <Link href="/#services" className="text-sm text-foreground/80 hover:text-foreground">
               Services
             </Link>
-            <Link href="/book" className="text-sm text-foreground/80 hover:text-foreground">
+            <Link href="/#booking" className="text-sm text-foreground/80 hover:text-foreground">
               Book Now
             </Link>
             <Link href="/account" className="text-sm text-foreground/80 hover:text-foreground">
