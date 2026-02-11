@@ -38,6 +38,12 @@ export function Header() {
             >
               FAQ
             </Link>
+            <Link
+              href="/gallery"
+              className="transition-colors hover:text-foreground/80 text-foreground/60"
+            >
+              Gallery
+            </Link>
           </nav>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
@@ -58,6 +64,7 @@ export function Header() {
                   <Link href="/#services" className="text-foreground" onClick={() => setIsOpen(false)}>Services</Link>
                   <Link href="/#booking" className="text-foreground/60" onClick={() => setIsOpen(false)}>Book Now</Link>
                   <Link href="/#faq" className="text-foreground/60" onClick={() => setIsOpen(false)}>FAQ</Link>
+                  <Link href="/gallery" className="text-foreground/60" onClick={() => setIsOpen(false)}>Gallery</Link>
                 </div>
               </div>
             </SheetContent>

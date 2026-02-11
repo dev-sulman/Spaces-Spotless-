@@ -17,6 +17,42 @@
       "description": "A modern and clean office space.",
       "imageUrl": "https://images.unsplash.com/photo-1495576775051-8af0d10f19b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjbGVhbiUyMG9mZmljZXxlbnwwfHx8fDE3NzA2NjUwNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "clean office"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Sparkling clean kitchen faucet and sink.",
+      "imageUrl": "https://images.unsplash.com/photo-1600600429402-8a7c2a7e2b8a?q=80&w=1080",
+      "imageHint": "clean kitchen"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Immaculate bathroom tiles and shower.",
+      "imageUrl": "https://images.unsplash.com/photo-1582582494913-4f006437b0a7?q=80&w=1080",
+      "imageHint": "clean bathroom"
+    },
+    {
+      "id": "gallery-3",
+      "description": "An organized and tidy office desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1520032525039-5369b5b95738?q=80&w=1080",
+      "imageHint": "tidy office"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Professional cleaner vacuuming a carpet in a living room.",
+      "imageUrl": "https://images.unsplash.com/photo-1598223630656-78d146740b17?q=80&w=1080",
+      "imageHint": "vacuuming carpet"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Squeegee cleaning a large window.",
+      "imageUrl": "https://images.unsplash.com/photo-1542882294-2ae3499d3fca?q=80&w=1080",
+      "imageHint": "window cleaning"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Mopping a shiny hardwood floor.",
+      "imageUrl": "https://images.unsplash.com/photo-1582736342682-964687664366?q=80&w=1080",
+      "imageHint": "mopping floor"
     }
   ]
 }

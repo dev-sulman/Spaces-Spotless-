@@ -20,6 +20,9 @@ export function Footer() {
             <Link href="/#faq" className="text-sm text-foreground/80 hover:text-foreground">
               FAQ
             </Link>
+            <Link href="/gallery" className="text-sm text-foreground/80 hover:text-foreground">
+              Gallery
+            </Link>
           </nav>
           <div className="flex space-x-4">
             <Link href="#" className="text-foreground/60 hover:text-foreground">
