@@ -17,9 +17,6 @@ export function Footer() {
             <Link href="/#booking" className="text-sm text-foreground/80 hover:text-foreground">
               Book Now
             </Link>
-            <Link href="/account" className="text-sm text-foreground/80 hover:text-foreground">
-              My Account
-            </Link>
             <Link href="/#faq" className="text-sm text-foreground/80 hover:text-foreground">
               FAQ
             </Link>
@@ -37,7 +34,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 text-center text-sm text-foreground/60">
-          © {new Date().getFullYear()} Spotless Spaces. All rights reserved.
+          © {new Date().getFullYear()} nova tech stdio llc. All rights reserved.
         </div>
       </div>
     </footer>

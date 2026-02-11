@@ -58,15 +58,11 @@ export function Header() {
                   <Link href="/#services" className="text-foreground" onClick={() => setIsOpen(false)}>Services</Link>
                   <Link href="/#booking" className="text-foreground/60" onClick={() => setIsOpen(false)}>Book Now</Link>
                   <Link href="/#faq" className="text-foreground/60" onClick={() => setIsOpen(false)}>FAQ</Link>
-                  <Link href="/#login" className="text-foreground/60" onClick={() => setIsOpen(false)}>Login</Link>
                 </div>
               </div>
             </SheetContent>
           </Sheet>
           <nav className="hidden md:flex items-center gap-2">
-            <Button variant="ghost" asChild>
-                <Link href="/#login">Log In</Link>
-            </Button>
             <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
                 <Link href="/#booking">Get a Quote</Link>
             </Button>
